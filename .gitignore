@@ -1,0 +1,16 @@
+# secrets & local config
+.env
+.env.*
+journey-qa.config.json
+
+# generated journeys for a specific app (the example stays)
+/journeys.json
+
+# results & runner artifacts
+journey-results/
+node_modules/
+runner/node_modules/
+
+# OS / editor
+.DS_Store
+*.log
